@@ -1,0 +1,113 @@
+body {
+  background-color: #f7ecde;
+  font-family: 'Poppins', sans-serif;
+}
+
+.main-title {
+  font-family: "Pacifico", cursive;
+  font-size: 50px;
+  color: #352e28;
+  display: inline-block;
+  background: linear-gradient(to top, #fec260 10%, transparent 40%);
+  padding: 0 10px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+
+.sub-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  background: linear-gradient(to right, #3ca55c, #b6ad4f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+}
+
+hr.divider {
+  border: none;
+  border-top: 2px dotted #000 !important;
+  opacity: 1 !important;
+  margin: 30px 0;
+}
+
+.form-section label {
+  color: #352e28;
+}
+
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding-right: 40px;
+}
+
+.form-control:focus {
+  border-color: #fec260;
+  box-shadow: 0 0 5px #ffcf6c;
+}
+
+.btn-submit {
+  background-color: #d1512d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #bb4120;
+}
+
+table {
+  background-color: #fff;
+}
+
+thead {
+  background-color: #f3d7ca;
+}
+
+.btn-visit {
+  background-color: #9eb23b;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 20px;
+}
+
+.btn-visit:hover {
+  background-color: #8a9e23;
+}
+
+.btn-delete {
+  background-color: #eb1d36;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 20px;
+}
+
+.btn-delete:hover {
+  background-color: #c4162b;
+}
+
+
+.status-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: none;
+}
+
+.status-icon i {
+  font-size: 18px;
+}
+
+.status-icon.valid i {
+  color: #198754; 
+}
+
+.status-icon.invalid i {
+  color: #dc3545; 
+}
